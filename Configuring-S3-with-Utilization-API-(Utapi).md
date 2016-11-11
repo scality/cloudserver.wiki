@@ -1,5 +1,3 @@
-# Configuring S3 with Utilization API (Utapi)
-
 ## Install S3
 
  ```
