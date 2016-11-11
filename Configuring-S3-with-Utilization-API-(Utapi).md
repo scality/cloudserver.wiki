@@ -29,7 +29,6 @@
  ```
  or start a redis container from Kitematic.
 
- 
 ## Add Redis configuration to S3
 
  After successfully installing Redis, the next step would be adding the config to S3. The default host is `127.0.0.1` and port is `6379`, but this may change depending on your installation.
@@ -47,7 +46,15 @@
     }
  ```
 
- 
+## Start Redis Server
+
+  If you locally installed Redis, it can be started using
+
+  ```
+    $./redis-server
+  ``` 
+  Or start the Redis container if you are using Docker or Kitematic.
+
 ## Start S3 Server
 
   Utapi works with both file and memory backends.
