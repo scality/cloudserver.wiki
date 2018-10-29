@@ -1,9 +1,21 @@
 Link to container image of [cloudserver](https://hub.docker.com/r/zenko/cloudserver/).
 
+* Merge branches 'w/8.1/improvement/ZENKO-1281-logRequestIds' and 'q/1599/8.0/improvement/ZENKO-1281-logRequestIds' into tmp/octopus/q/8.1
+* Merge branch 'improvement/ZENKO-1281-logRequestIds' into q/8.0
+* Merge branch 'improvement/ZENKO-1281-logRequestIds' into tmp/octopus/w/8.1/improvement/ZENKO-1281-logRequestIds
+* improvement: log external request id
+* Merge branch 'bugfix/ZENKO-1274-fixLogProperty' into q/8.1
+* Merge branch 'w/8.0/improvement/S3C-1745-bucket-deletion' into tmp/octopus/w/8.1/improvement/S3C-1745-bucket-deletion
+* Merge remote-tracking branch 'origin/improvement/S3C-1745-bucket-deletion' into w/8.0/improvement/S3C-1745-bucket-deletion
+* refactor: remove circular dependency
+* improvement: abort mpus on bucket deletion
+* refactor: obfuscate abortMPU logic into a utility
 * Merge branch 'bugfix/wait-for-local-port-fix' into tmp/octopus/w/8.1/bugfix/wait-for-local-port-fix
 * Revert "bugfix: reduce flakiness of server startup wait"
 * ft: ZENKO 390 aws user-agent tagging
+* improvement: add aws request ids to logs
 * ft: ZENKO 1042 azure user-agent tagging"
+* bf: ZENKO-1274 fix log property name
 * bugfix: ZENKO-1269 fix undefined callback
 * Merge branch 'w/8.0/feature/S3C-1499-apiv2' into tmp/octopus/w/8.1/feature/S3C-1499-apiv2
 * bugfix: ZENKO-697 Add abort MPU in route backbeat
