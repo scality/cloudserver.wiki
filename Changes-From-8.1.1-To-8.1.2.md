@@ -1,4 +1,13 @@
 Link to container image of [cloudserver](https://hub.docker.com/r/zenko/cloudserver/).
+* Merge branch 'feature/ZENKO-717' into q/8.1
+* ft: ZENKO-717: replicationBackends constant moved to Arsenal
+* Merge branch 'improvement/update-python-dependencies' into tmp/octopus/w/8.1/improvement/update-python-dependencies
+* improvement: ignore .tox dir
+* improvement: update python dependencies for docs
+* ZENKO-833: include ingestion option for bucket creation
+* Merge remote-tracking branch 'origin/w/8.0/feature/S3C-1807-MD-admin-routes' into w/8.1/feature/S3C-1807-MD-admin-routes
+* Merge remote-tracking branch 'origin/feature/S3C-1807-MD-admin-routes' into w/8.0/feature/S3C-1807-MD-admin-routes
+* feature: S3C-1807 proxy route for metadata
 * feat(ZENKO-1270): pfs external backend
 * feat(ZENKO-1270): pfs daemon
 * Merge branch 'w/8.1/bugfix/ZENKO-1311-ci-fixes' into tmp/octopus/q/8.1
