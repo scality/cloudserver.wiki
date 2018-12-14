@@ -1,4 +1,20 @@
 Link to container image of [cloudserver](https://hub.docker.com/r/zenko/cloudserver/).
+
+* Merge branch 'bugfix/ZENKO-1365-orbit-ring-s3-https' into tmp/octopus/w/8.1/bugfix/ZENKO-1365-orbit-ring-s3-https
+* bugfix: ZENKO-1365 Orbit set https for RING+S3
+* feature: ZENKO-733 Lifecycle non-versioned buckets
+* Merge branch 'feature/ZENKO-557-gcCloudLocations' into q/8.1
+* Merge branch 'bugfix/ZENKO-1290-Add-CEPH-copy-object-support' into q/8.1
+* feature: ZENKO-732 Lifecycle transition policies
+* ZENKO-557 pass 'deleteVersion' param to backend
+* bugfix(ZENKO-1290): Add CEPH copy object support
+* Merge branch 'feature/ZENKO-1351-pfs-client-delete' into q/8.1
+* feat(PfsClient): add delete functionality
+* feature: ZENKO-1359 add ingestion capability
+* Make CI env var force path style buckets
+* Merge branch 'w/8.0/bugfix/S3C-1843-fix-npm-dependency-vuln' into tmp/octopus/w/8.1/bugfix/S3C-1843-fix-npm-dependency-vuln
+* Merge remote-tracking branch 'origin/bugfix/S3C-1843-fix-npm-dependency-vuln' into w/8.0/bugfix/S3C-1843-fix-npm-dependency-vuln
+* bugfix: S3C-1843 update ver. for npm-run-all
 * Merge branch 'feature/ZENKO-717' into q/8.1
 * ft: ZENKO-717: replicationBackends constant moved to Arsenal
 * Merge branch 'improvement/update-python-dependencies' into tmp/octopus/w/8.1/improvement/update-python-dependencies
