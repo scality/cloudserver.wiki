@@ -4,22 +4,29 @@ Every S3 Connector(S3C) release has a corresponding tag in Git for Cloudserver. 
 ## Run as a Docker container
 This requires docker installed on the machine. Docker can be installed by following the instructions at https://www.docker.com/products/docker-desktop
 
-Note: For S3C release 7.4.4.7 use 7.4.4.7 as the release number
-```
-export $S3C-VERSION=<release number>
-git clone https://github.com/scality/cloudserver.git && cd cloudserver
-git checkout tags/$S3C-VERSION
+Note: For example, to match S3C release 7.4.4.8 use 7.4.4.8 as the release number
+```bash
+#!/bin/bash
+
+export S3C_VERSION=<release version>
+echo "Building $S3C_VERSION"
+git clone https://github.com/scality/cloudserver.git cloudserver-$S3C_VERSION
+cd cloudserver-$S3C_VERSION
+git checkout tags/$S3C_VERSION
 echo node_modules >> .dockerignore
-docker build ./ -t cloudserver:$S3C-VERSION
-docker run -d --name cloudserver-$S3C-VERSION -p 8000:8000 cloudserver:S3C-VERSION
+docker build ./ -t cloudserver:$S3C_VERSION
+docker run -d --name cloudserver-$S3C_VERSION -p 8000:8000 cloudserver:$S3C_VERSION
 ```
 
 ## Run directly on the development environment
 This requires Node.js version 6.x installed on the host machine.
-```
-export $S3C-VERSION=<release number>
-git clone https://github.com/scality/cloudserver.git && cd cloudserver
-git checkout tags/$S3C-VERSION
+```bash
+#!/bin/bash
+
+export S3C_VERSION=<release version>
+git clone https://github.com/scality/cloudserver.git cloudserver-$S3C_VERSION
+cd cloudserver-$S3C_VERSION
+git checkout tags/$S3C_VERSION
 npm install
 npm start
 ```
