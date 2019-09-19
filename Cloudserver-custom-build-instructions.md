@@ -20,6 +20,7 @@ docker run -d --name cloudserver-$S3C_VERSION -p 8000:8000 cloudserver:$S3C_VERS
 
 ## Run directly on the development environment
 This requires Node.js version 6.x installed on the host machine.
+Note: If npm errors with 
 ```bash
 #!/bin/bash
 
