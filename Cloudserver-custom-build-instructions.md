@@ -9,7 +9,7 @@ Note: For example, to match S3C release 7.4.4.8 use 7.4.4.8 as the release numbe
 #!/bin/bash
 
 export S3C_VERSION=<release version>
-echo "Building $S3C_VERSION"
+echo "Building Cloudserver Version $S3C_VERSION"
 git clone https://github.com/scality/cloudserver.git cloudserver-$S3C_VERSION
 cd cloudserver-$S3C_VERSION
 git checkout tags/$S3C_VERSION
@@ -24,6 +24,7 @@ This requires Node.js version 6.x installed on the host machine.
 #!/bin/bash
 
 export S3C_VERSION=<release version>
+echo "Building Cloudserver Version $S3C_VERSION"
 git clone https://github.com/scality/cloudserver.git cloudserver-$S3C_VERSION
 cd cloudserver-$S3C_VERSION
 git checkout tags/$S3C_VERSION
