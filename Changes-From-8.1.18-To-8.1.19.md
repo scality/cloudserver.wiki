@@ -10,7 +10,6 @@
 * bugfix: S3C-2527 effectively reuse sproxyd connections
 * bugfix: ZENKO-2250 rework chunked upload stream handling
 * bugfix: S3C-2504 cleanup test bucket
-* Merge branch 'w/7.6/bugfix/S3C-2504-revertYarnChangeOnUtapiDependencies' into tmp/octopus/w/8.1/bugfix/S3C-2504-revertYarnChangeOnUtapiDependencies
 * bugfix: S3C-2504 revert changes in UTAPI dependencies
 * bugfix: S3C-2504 rework chunked upload stream handling
 * ZENKO-2238 changing worker type to kube pod
