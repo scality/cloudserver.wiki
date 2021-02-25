@@ -19,7 +19,7 @@ docker run -d --name cloudserver-$S3C_VERSION -p 8000:8000 cloudserver:$S3C_VERS
 ```
 
 ## Run directly on the development environment
-This requires Node.js version 6.x installed on the host machine.
+This requires Node.js version 10.x installed on the host machine.
 Note: If npm errors with 
 ```bash
 #!/bin/bash
@@ -29,8 +29,8 @@ echo "Building Cloudserver Version $S3C_VERSION"
 git clone https://github.com/scality/cloudserver.git cloudserver-$S3C_VERSION
 cd cloudserver-$S3C_VERSION
 git checkout tags/$S3C_VERSION
-npm install
-npm start
+yarn
+yarn start
 ```
 
 This will have Cloudserver running on port 8000 on the loopback interface, so http://localhost:8000 can be used as an endpoint. The default credentials are
